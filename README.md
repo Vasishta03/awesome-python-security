@@ -41,6 +41,8 @@ Supported by: [GuardRails.io](https://www.guardrails.io)
 - [Bandit](https://github.com/PyCQA/bandit) - Bandit is a tool designed to find common security issues in Python code.
 - [Pyt](https://github.com/python-security/pyt) - A Static Analysis Tool for Detecting Security Vulnerabilities in Python Web Applications.
 - [Detect Secrets](https://libraries.io/pypi/detect-secrets) - An enterprise friendly way of detecting and preventing secrets in code.
+- [leakscan](https://github.com/Vasishta03/secret-scanner) - Detects leaked API keys and secrets across 84+ patterns, scans git history and staged changes, verifies if leaked tokens are still live. Pure Python, pip install.
+
 
 ## Vulnerabilities and Security Advisories
 
